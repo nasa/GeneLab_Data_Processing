@@ -796,7 +796,7 @@ featureCounts -p \
 **Output Data:**
 
 - **FeatureCounts_GLbulkRNAseq.tsv** (table containing raw read counts per gene for each sample)
-- **FeatureCounts_GLbulkRNAseq.tsv.summary** (table containing counting statistics for each sample)
+- FeatureCounts_GLbulkRNAseq.tsv.summary (table containing counting statistics for each sample)
 
 <br>
 
