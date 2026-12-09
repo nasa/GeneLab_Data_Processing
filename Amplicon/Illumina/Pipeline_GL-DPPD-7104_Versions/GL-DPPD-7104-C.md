@@ -54,8 +54,7 @@ Software Updates and Changes:
 | patchwork    | N/A              | 1.3.0         |
 | rstatix      | N/A              | 0.7.2         |
 | multcompView | N/A              | 0.1-10        |
-| scales       | N/A              | 1.3.0         |
-| dendextend   | N/A              | 1.19.0        |
+| dendextend   | 1.19.0           | N/A           |
 
 - Added new processing steps in R to generate processed data outputs for alpha and beta diversity, taxonomic summary plots, and differential abundance:
   - Alpha Diversity Analysis ([Step 7](#7-alpha-diversity-analysis))
@@ -150,8 +149,6 @@ Software Updates and Changes:
 |patchwork|1.3.0|[https://CRAN.R-project.org/package=patchwork](https://CRAN.R-project.org/package=patchwork)|
 |rstatix|0.7.2|[https://CRAN.R-project.org/package=rstatix](https://CRAN.R-project.org/package=rstatix)|
 |multcompView|0.1-10|[https://CRAN.R-project.org/package=multcompView](https://CRAN.R-project.org/package=multcompView)|
-|scales|1.3.0|[https://CRAN.R-project.org/package=scales](https://CRAN.R-project.org/package=scales)|
-|dendextend|1.19.0|[https://CRAN.R-project.org/package=dendextend](https://CRAN.R-project.org/package=dendextend)|
 
 # Reference databases used
 
@@ -712,7 +709,6 @@ library(DescTools)
 library(taxize)
 library(mia)
 library(utils)
-library(scales)
 library(tidyverse)
 library(vsn)
 library(hexbin)
